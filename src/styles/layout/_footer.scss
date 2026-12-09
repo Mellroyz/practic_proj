@@ -118,7 +118,7 @@ footer.footer {
 
     @include max-w($tablet) {
         .footer__top-content {
-            padding-top: 42px;
+            padding-top: 0px;
         }
 
         .footer__payments-content {
@@ -142,7 +142,7 @@ footer.footer {
         margin-top: 20px;
 
         .footer__top-content {
-            padding-top: 140px;
+            padding-top: 0px;
         }
 
         .footer__bottom {
